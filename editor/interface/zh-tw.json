@@ -51,7 +51,7 @@
     "gui.connection.scanning.noPeripheralsFound": "沒有找到裝置",
     "gui.connection.scanning.instructions": "在列表中選擇你的裝置",
     "gui.connection.search": "重新整理",
-    "gui.connection.unavailable.installscratchlink": "確定你已經安裝並執行 OpenBlock Link",
+    "gui.connection.unavailable.installscratchlink": "確定你已經安裝並執行 Robocoders Link",
     "gui.connection.unavailable.connectUsbEnableBluetooth": "請確認USB線已連接或藍牙已經開啟",
     "gui.connection.unavailable.tryagainbutton": "再試一次",
     "gui.connection.unavailable.helpbutton": "幫助",
